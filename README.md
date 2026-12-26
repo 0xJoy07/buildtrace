@@ -13,4 +13,4 @@ For anyone who has ever stared at a failed build and whispered, "But I only chan
 
 ## Quick start
 
-You're already running the entire project. Scroll back up to restart.
+See [local setup and verification](OPERATIONS.md) for Neon configuration, migrations, the worker, tests and API usage.
